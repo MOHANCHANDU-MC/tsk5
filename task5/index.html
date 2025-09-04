@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="coffee-shop-logo.webp" type="image/png">
+
+</head>
+<body>
+  <div class="navbar">
+   <div class="head-left">
+    <img src="coffee-shop-logo.webp" alt="coffee-shop-logo">
+   </div>
+   <div class="head-right"> 
+   <a href="#home">Home</a>
+   <a href="#about">About</a>
+   <a href="#menu">Menu</a>
+   <a href="#review">Review</a>
+   <a href="#contact">Contact</a>
+    <span id="search-icon" style="cursor: pointer;">🔍</span>
+
+    <!-- Cart Icon -->
+    <span id="cart-icon" style="cursor: pointer;">🛒</span>
+   </div>
+  </div>
+  
+  <hr>
+    <section id="home" class="home">
+      <div class="home-text">
+        <h1>Fresh Coffee In</br>The Morning</h1>
+        <p>Welcome to your cozy corner for the perfect cup.</br>Our freshly brewed coffee and inviting atmosphere make every morning feel special.Sit back, sip, and let the day begin on a delicious note.</p>
+        <button type="button" id="get-now-btn">Get It Now</button>
+    </div>
+      </section>
+      <hr>
+  <section id="about" class="about">
+    <div class="about-main">
+    <span class="about-h">ABOUT</span>
+    <span class="about-p">US</span>
+    </div>
+    <div class="about-text">
+      <div class="about-right">
+      <img src="coffee-about.jpg" alt="coffee-about-image">
+      </div>
+      <div class="about-left">
+      <h1>What Makes Our Coffee Special ?</h1>
+      <p>At our coffee shop, every detail matters. We source the finest, ethically grown beans from select regions around the world, roast them to bring out their unique character, and craft each cup with precision and care. Our commitment to quality ensures an exceptional coffee experience — refined, distinctive, and unforgettable.</p>
+      <p>We carefully select the finest beans, roast them to perfection, and craft each cup with love. Every sip tells the story of our passion and dedication to great coffee.
+     </p>
+      <button type="button"  id="get-now-about">Get It Now</button>
+      </div>
+    </div>
+  </section>
+  <hr>
+  <section id="menu">
+    <div class="menu-head">
+     <span class="about-h">OUR</span>
+    <span class="about-p">MENU</span>
+    </div>
+  </section>
+  <section id="menu">
+    <div class="menu-items">
+      <div class="item1">
+         <h3>Cappuccino</h3>
+        <img src="Cappuccino-1.jpeg" alt="Cappuccino-1" class="image">
+        <div class="size">
+          <label type="size">Select Size:</label>
+          <select id="size">
+            <option value="120">Small</option>
+            <option value="150" selected>Medium</option>
+            <option value="180">Large</option>
+          </select>
+        </div>
+         <div id="price">Price: ₹150</div>
+         <button type="button">Order Now</button>
+      </div>
+      <div class="item1">
+        <h3>Mocha Latte</h3>
+        <img src="Mocha latte-2.jpg" alt="mocha latte-2" class="">
+        <label type="size">Select Size:</label>
+        <select id="size">
+          <option value="100">Small</option>
+          <option value="150" selected>Medium</option>
+          <option value="200">Large</option>
+        </select>
+          <div id="price">Price: ₹150</div>
+           <button type="button">Order Now</button>
+      </div>
+      <div class="item1">
+      <h3>Latte</h3>
+      <img src="Latte -3.jpg" alt="latte-2">
+      <label type="size">Select Size:</label>
+      <select id="size">
+         <option value="70">Small</option>
+          <option value="100" selected>Medium</option>
+          <option value="130">Large</option>
+      </select>
+      <div id="price">Price: ₹70</div>
+           <button type="button">Order Now</button>
+    </div>
+    <div class="item1">
+      <h3>Brown Coffee</h3>
+      <img src="Brown coffee-4.jpg" alt="Brown-coffee">
+      <label type="size">Select Size:</label>
+      <select id="size">
+         <option value="130">Small</option>
+          <option value="160" selected>Medium</option>
+          <option value="200">Large</option>
+      </select>
+      <div id="price">Price: ₹160</div>
+           <button type="button">Order Now</button>
+    </div>
+    <div class="item-container">
+    <div class="item1">
+      <h3>Americano</h3>
+      <img src="americano_b74a8154-454b-4f74-9a6c-95fbc4152ed3_800x.webp" alt="Americano">
+      <label type="size">Select Size:</label>
+      <select id="size">
+         <option value="110">Small</option>
+          <option value="140" selected>Medium</option>
+          <option value="170">Large</option>
+      </select>
+      <div id="price">Price: ₹140</div>
+           <button type="button">Order Now</button>
+           </div>
+      <div class="item1">
+      <h3>Cortado</h3>
+      <img src="Cortado -6.jpg" alt="Cortado">
+      <label type="size">Select Size:</label>
+      <select id="size">
+         <option value="140">Small</option>
+          <option value="170" selected>Medium</option>
+          <option value="200">Large</option>
+      </select>
+      <div id="price">Price: ₹170</div>
+           <button type="button">Order Now</button>
+</div>
+<div class="item1">
+      <h3>Ristretto</h3>
+      <img src="Ristretto-7.jpeg" alt="Ristretto">
+      <label type="size">Select Size:</label>
+      <select id="size">
+         <option value="150">Small</option>
+          <option value="180" selected>Medium</option>
+          <option value="210">Large</option>
+      </select>
+      <div id="price">Price: ₹180</div>
+           <button type="button">Order Now</button>     
+
+    </div>
+    <div class="item1">
+      <h3>Irish</h3>
+      <img src="Irish -8.avif" alt="Irish">
+      <label type="size">Select Size:</label>
+      <select id="size">
+         <option value="180">Small</option>
+          <option value="220" selected>Medium</option>
+          <option value="260">Large</option>
+      </select>
+      <div id="price">Price: ₹220</div>
+           <button type="button">Order Now</button>     
+    </div>
+</div>
+<div class="item-container-2">
+  <div class="item1">
+      <h3>Long Black</h3>
+      <img src="Long black-9.webp" alt="Long black-9">
+      <label type="size">Select Size:</label>
+      <select id="size">
+         <option value="120">Small</option>
+          <option value="150" selected>Medium</option>
+          <option value="180">Large</option>
+      </select>
+      <div id="price">Price: ₹150</div>
+           <button type="button">Order Now</button>     
+</div>
+<div class="item1">
+      <h3>Affogato</h3>
+      <img src="Affogato-10.jpg" alt="Affogato">
+      <label type="size">Select Size:</label>
+      <select id="size">
+         <option value="160">Small</option>
+          <option value="200" selected>Medium</option>
+          <option value="240">Large</option>
+      </select>
+      <div id="price">Price: ₹200</div>
+           <button type="button">Order Now</button>     
+</div>
+<div class="item1">
+      <h3>French Coffee</h3>
+      <img src="french coffee-11.jpg" alt="french-coffee">
+      <label type="size">Select Size:</label>
+      <select id="size">
+         <option value="170">Small</option>
+          <option value="210" selected>Medium</option>
+          <option value="240">Large</option>
+      </select>
+      <div id="price">Price: ₹210</div>
+           <button type="button">Order Now</button>     
+</div>
+<div class="item1">
+      <h3>Filter Coffee</h3>
+      <img src="filter coffee-12.jpeg" alt="filter-coffee">
+      <label type="size">Select Size:</label>
+      <select id="size">
+         <option value="90">Small</option>
+          <option value="120" selected>Medium</option>
+          <option value="150">Large</option>
+      </select>
+      <div id="price">Price: ₹120</div>
+           <button type="button">Order Now</button>     
+</div>
+</div>
+  </section>
+  <hr>
+  <section id="review">
+    <div class="about-main">
+     <span class="about-h">CUSTOMER</span>
+    <span class="about-p">REVIEWS</span>
+    </div>
+    <div class="review-container">
+      <div class="review">
+      <p>☕ “Best coffee in town! The aroma and flavor are unmatched. Highly recommended!”</p>
+      <h4>- Priya Sharma</h4>
+    </div>
+    <div class="review">
+      <p>☕ “Lovely ambience, friendly staff, and perfect cappuccino. My favorite hangout spot!”</p>
+      <h4>- Rahul Verma</h4>
+    </div>
+    <div class="review">
+      <p>☕ “Tried their cold brew and it was amazing. Smooth and refreshing!”</p>
+      <h4>- Sneha Patel</h4>
+    </div>
+    <div class="review">
+  <p>☕ “The espresso here is rich, bold, and perfectly balanced. A real treat for coffee lovers!”</p>
+  <h4>- Ananya Reddy</h4>
+</div>
+
+<div class="review">
+  <p>☕ “Absolutely love the mocha — smooth, chocolaty, and not too sweet. Perfect!”</p>
+  <h4>- Karan Mehta</h4>
+</div>
+
+<div class="review">
+  <p>☕ “Their filter coffee has such an authentic flavor. Reminds me of home!”</p>
+  <h4>- Divya Menon</h4>
+</div>
+
+<div class="review">
+  <p>☕ “Best caramel latte I’ve ever had. Creamy, flavorful, and comforting.”</p>
+  <h4>- Saurabh Jain</h4>
+</div>
+
+<div class="review">
+  <p>☕ “The cold brew is delightfully smooth with no bitterness. Really refreshing!”</p>
+  <h4>- Meera Joshi</h4>
+</div>
+
+<div class="review">
+  <p>☕ “Irish coffee here is divine — strong coffee with the perfect hint of sweetness.”</p>
+  <h4>- Arvind Rao</h4>
+</div>
+    </div>
+  </section>
+  <hr>
+    <section id="contact" class="contact">
+  <div class="about-main">
+    <span class="about-h">CONTACT</span>
+    <span class="about-p">US</span>
+  </div>
+
+  <div class="contact-content">
+    <div class="contact-info">
+      <p><strong>📞 Phone:</strong> +91-9876543210</p>
+      <p><strong>📧 Email:</strong> info@coffeeshop.com</p>
+      <p><strong>📍 Address:</strong> 123 Coffee Street, Hyderabad, India</p>
+    </div>
+
+    <div class="contact-form">
+      <h3>Send Us a Message</h3>
+      <form>
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+
+  </section>
+  <script src="main.js"></script>
+</body>
+</html>
